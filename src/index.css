@@ -1,0 +1,115 @@
+/* ============================================== */
+/* GLOBAIS / RESET */
+/* ============================================== */
+*{
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    /* Colors */
+    --color-alerts-green:#004E05;
+    --color-alerts-red:#770000;
+    --color-secondary-white:#FFFFFF;
+    --color-secondary-dark:#101821;
+    --color-secondary-l-gray:#5C6574;
+    --color-primary-orange:#EA6D27;
+
+    /* Fontes */
+    --font-title: "David Libre", serif;
+    --font-body2: "Inter", sans-serif;
+    --font-h1: 60px;
+    --font-h2:48px;
+    --font-h3:28px;
+    --font-h4:22px;
+    --font-button:20px;
+    --font-body:16px;
+}
+
+/* ============================================== */
+/* REGRAS DO TEMA ESCURO (DARK THEME) - COMPLETAS */
+/* ============================================== */
+
+/* Fundo Principal do Body (mantendo seu preto original) */
+body.dark-theme {
+    background-color: #000000; 
+}
+
+/* Cor do texto: Força o texto para branco ou cinza claro (#d4d4d4) */
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h4 {
+    color: var(--color-secondary-white); 
+}
+
+/* Seletor específico de Parágrafos (mantendo seu #d4d4d4FF) */
+body.dark-theme p {
+    color: #d4d4d4FF;
+}
+
+/* Links (Tags 'a') e itens de lista (mantendo seu #d4d4d4FF) */
+body.dark-theme a,
+body.dark-theme li {
+    color: #d4d4d4FF;
+}
+
+/* Header */
+.dark-theme header {
+    background-color: #000000; 
+}
+.dark-theme .nav-header a {
+    color: var(--color-secondary-white);
+}
+
+/* Main Content */
+.dark-theme .main-content h1 {
+    color: var(--color-secondary-white);
+}
+.dark-theme .btn-order{
+    background-color: var(--color-secondary-white);
+    color: var(--color-secondary-dark);
+}
+
+/* Seções de Conteúdo (mantendo seu #080808) */
+.dark-theme .section-differences,
+.dark-theme .section-highlights,
+.dark-theme .section-reviews,
+.dark-theme .section-maps {
+    background-color: #080808; 
+}
+
+/* Cards (mantendo seu #000000) */
+.dark-theme .card-differences{
+    border: 1px solid var(--color-primary-orange);
+}
+.dark-theme .card-highlights,
+.dark-theme .card-reviews {
+    background-color: #000000;
+}
+.dark-theme .card-highlights h3,
+.dark-theme .card-highlights p {
+    color: var(--color-secondary-white);
+}
+
+/* Reservation Label */
+.dark-theme .section-reservation label{
+    color: var(--color-secondary-white);
+    font-family: var(--font-title);
+}
+
+/* ------------------------------------------------ */
+/* SLIDER (TOGGLE) - REGRAS DE TEMA */
+/* ------------------------------------------------ */
+
+/* Inversão do Trilho: Fundo fica BRANCO no modo escuro */
+.dark-theme .toggle-theme {
+    background-color: var(--color-secondary-white); 
+}
+
+/* Cor do Indicador: Fica ESCURO no modo escuro */
+.dark-theme .toggle-theme .indicador {
+    background-color: var(--color-secondary-dark); 
+}
