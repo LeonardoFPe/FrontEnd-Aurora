@@ -22,6 +22,14 @@ footer{
     gap: 15px;
 }
 
+.icons-sociais-footer img{
+    transition: 0.5s;
+}
+
+.icons-sociais-footer img:hover{
+    transform: scale(1.1);
+}
+
 .menu-footer{
     display: flex;
     flex-direction: column;
@@ -38,6 +46,11 @@ footer{
     color: var(--color-secondary-dark);
     font-family: var(--font-body2);
     font-size: var(--font-body);
+    transition: 0.5s;
+}
+
+.menu-footer a:hover{
+    color: #949393;
 }
 
 .addres-footer{

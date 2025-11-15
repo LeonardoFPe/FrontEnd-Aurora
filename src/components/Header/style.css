@@ -16,6 +16,11 @@ header{
     text-decoration: none;
     color: var(--color-secondary-dark);
     font-family: var(--font-body2);
+    transition: 0.5s;
+}
+
+.nav-header a:hover{
+    color: #8f8d8d;
 }
 
 .btn-reservation{
@@ -26,9 +31,48 @@ header{
     font-family: var(--font-title);
     font-size: var(--font-button);
     border-radius: 15px 3px;
+    transition: 0.5s;
+}
+
+.btn-reservation:hover{
+    background-color: #b44607;
 }
 
 .header-actions{
     display: flex;
-    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.toggle-theme {
+    /* Trilho */
+    width: 60px;
+    height: 30px;
+    background-color: var(--color-secondary-l-gray); /* Fundo padrão (Tema Claro) */
+    border-radius: 150px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+    margin-top: 20px; 
+}
+
+.toggle-theme .indicador {
+    /* Indicador (Bolinha) */
+    background-color: var(--color-secondary-white); /* Cor padrão (Tema Claro) */
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    transform: scale(.7);
+    position: absolute;
+    top: 0;
+    left: 0; 
+    transition: left 0.3s ease, background-color 0.3s ease, transform 0.3s ease; 
+}
+
+/* --- MOVIMENTO E COR DO INDICADOR NO MODO ESCURO --- */
+/* Esta regra move o indicador quando a classe 'trilho-dark' está ativa no pai */
+.toggle-theme.trilho-dark .indicador {
+    left: 30px; 
+    background-color: var(--color-primary-orange); /* Laranja para destaque no modo dark */
 }

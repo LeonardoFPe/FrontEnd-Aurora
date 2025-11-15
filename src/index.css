@@ -64,6 +64,7 @@ body.dark-theme li {
     color: var(--color-secondary-white);
 }
 
+
 /* Main Content */
 .dark-theme .main-content h1 {
     color: var(--color-secondary-white);
@@ -100,11 +101,8 @@ body.dark-theme li {
     font-family: var(--font-title);
 }
 
-/* ------------------------------------------------ */
-/* SLIDER (TOGGLE) - REGRAS DE TEMA */
-/* ------------------------------------------------ */
 
-/* Inversão do Trilho: Fundo fica BRANCO no modo escuro */
+
 .dark-theme .toggle-theme {
     background-color: var(--color-secondary-white); 
 }

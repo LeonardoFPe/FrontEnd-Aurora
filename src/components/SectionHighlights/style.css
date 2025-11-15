@@ -32,6 +32,12 @@
     width: 300px;    
     background-color: var(--color-secondary-white);
     border-radius: 20px 5px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.card-highlights:hover{
+    transform: scale(1.03);
 }
 
 .card-highlights h3{
